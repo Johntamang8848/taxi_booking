@@ -1,0 +1,89 @@
+CityCab console demonstration
+Command: python3 main.py --demo --data-dir /tmp/opencode/console-demo
+Flow: customer login -> view bookings -> logout -> exit
+
+CityCab created default accounts in /tmp/opencode/console-demo
+  Administrator: admin / Admin@123
+  Drivers:       driver1, driver2, driver3 / Driver@123
+Demo customer: jane@example.com
+Demo bookings created (one assigned, one pending).
+
+====================================================================================================
+                              C I T Y C A B
+                         Taxi Booking System
+                      Text-based menu interface
+====================================================================================================
+
+  Main Menu
+  ---------
+  1. Customer login
+  2. Register as a new customer
+  3. Driver login
+  4. Administrator login
+  5. Exit
+
+  Select an option (1-5): 1
+
+====================================================================================================
+  Customer Login
+====================================================================================================
+  Email address (blank to go back): jane@example.com
+  Password: 
+
+  [OK] Welcome back, Jane Doe!
+
+====================================================================================================
+  Customer Portal
+  Jane Doe  |  jane@example.com  |  C0001
+====================================================================================================
+  Upcoming trips: 2   Completed: 0   Cancelled: 0
+
+  Customer Menu
+  -------------
+  1. Book a taxi
+  2. View my bookings
+  3. Update a booking
+  4. Cancel a booking
+  5. Logout
+
+  Select an option (1-5): 2
+
+====================================================================================================
+  My Bookings
+====================================================================================================
+  Ref   | Date        | Time  | Pickup                  | Drop-off               | Driver      | Status  
+  ------+-------------+-------+-------------------------+------------------------+-------------+---------
+  B0001 | 09 Dec 2026 | 09:30 | Bedford Railway Station | Luton Airport Terminal | Aisha Patel | Assigned
+  B0002 | 10 Dec 2026 | 14:00 | Bedford High Street     | Milton Keynes Central  | Unassigned  | Pending 
+
+  Press Enter to continue...
+
+====================================================================================================
+  Customer Portal
+  Jane Doe  |  jane@example.com  |  C0001
+====================================================================================================
+  Upcoming trips: 2   Completed: 0   Cancelled: 0
+
+  Customer Menu
+  -------------
+  1. Book a taxi
+  2. View my bookings
+  3. Update a booking
+  4. Cancel a booking
+  5. Logout
+
+  Select an option (1-5): 5
+
+  [i] You have been logged out.
+
+  Main Menu
+  ---------
+  1. Customer login
+  2. Register as a new customer
+  3. Driver login
+  4. Administrator login
+  5. Exit
+
+  Select an option (1-5): 5
+
+  [i] Thank you for using CityCab. Goodbye!

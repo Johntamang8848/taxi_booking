@@ -1,0 +1,14 @@
+# Runtime data created by the application.
+data/
+
+# Python bytecode caches.
+__pycache__/
+*.py[cod]
+
+# Local virtual environments.
+.venv/
+venv/
+
+# Editor and OS files.
+.DS_Store
+Thumbs.db
